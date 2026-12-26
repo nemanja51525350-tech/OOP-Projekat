@@ -52,6 +52,9 @@ Primer: tekst `Zdravo!` sa pomakom 3 daje `Cgudyr!`.
 - **Apstrakcija:** apstraktna klasa `Sifra` i interfejs `Sifrujuci`
 - **Kolekcije:** `ArrayList` sifara i zapisa
 
+# Napomena
+- projekat koristi java 21
+
 ## Ogranicenja
 
 Sifruju se samo slova A-Z i a-z. Ostali znakovi, ukljucujuci slova sa kvacicama, ostaju nepromenjeni. Poruka moze imati najvise 500 znakova.
